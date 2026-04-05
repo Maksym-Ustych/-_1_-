@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ustich\\Desktop\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\3 \u041A\u0423\u0420\u0421\\\u041E\u041E\u041F\\\u043D\u0430 12.04.26\\Lab24_OOP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4306CA5E-5687-4B71-A41B-F13DB47C2FE2}|Lab24_OOP\\Lab24_OOP.vcxproj|C:\\Users\\Ustich\\Desktop\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\3 \u041A\u0423\u0420\u0421\\\u041E\u041E\u041F\\\u043D\u0430 12.04.26\\Lab24_OOP\\Lab24_OOP\\Lab24_OOP.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4306CA5E-5687-4B71-A41B-F13DB47C2FE2}|Lab24_OOP\\Lab24_OOP.vcxproj|solutionrelative:Lab24_OOP\\Lab24_OOP.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Lab24_OOP.cpp",
+              "DocumentMoniker": "C:\\Users\\Ustich\\Desktop\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\3 \u041A\u0423\u0420\u0421\\\u041E\u041E\u041F\\\u043D\u0430 12.04.26\\Lab24_OOP\\Lab24_OOP\\Lab24_OOP.cpp",
+              "RelativeDocumentMoniker": "Lab24_OOP\\Lab24_OOP.cpp",
+              "ToolTip": "C:\\Users\\Ustich\\Desktop\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\3 \u041A\u0423\u0420\u0421\\\u041E\u041E\u041F\\\u043D\u0430 12.04.26\\Lab24_OOP\\Lab24_OOP\\Lab24_OOP.cpp",
+              "RelativeToolTip": "Lab24_OOP\\Lab24_OOP.cpp",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAuwH8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-04T17:26:25.607Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
